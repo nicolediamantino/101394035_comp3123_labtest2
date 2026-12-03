@@ -1,16 +1,113 @@
-# React + Vite
+# Weatherly – COMP3123 Lab Test 2
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Student Information
 
-Currently, two official plugins are available:
+- **Name:** Nicole Diamantino
+- **Student ID:** 101394035
+- **Course:** COMP3123 – Full Stack Development I
+- **Assignment:** Lab Test 2
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Project Description
 
-## React Compiler
+Weatherly is a responsive weather application built using React. It allows users to search for cities worldwide and retrieve current weather information through the OpenWeatherMap API.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The application features a modern blue gradient interface with translucent cards and weather icons.
 
-## Expanding the Oxlint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- Search weather by city name
+- Current temperature in Celsius
+- Weather conditions and icons
+- Feels-like temperature
+- Minimum and maximum temperatures
+- Humidity and atmospheric pressure
+- Wind speed and direction
+- Visibility and cloudiness
+- Sunrise and sunset times
+- Loading and error handling
+- Responsive design
+
+## Technologies Used
+
+- React
+- Vite
+- JavaScript
+- CSS
+- Axios
+- RxJS
+- Lucide React
+- OpenWeatherMap API
+- Vercel
+
+## API Integration
+
+The application uses the OpenWeatherMap Current Weather API.
+
+Endpoint:
+
+`https://api.openweathermap.org/data/2.5/weather`
+
+Axios is used to retrieve weather data, while RxJS observables manage the API response. React hooks and props are used to manage application state and pass data between components.
+
+## Installation and Setup
+
+1. Clone the GitHub repository.
+2. Navigate to the project directory.
+3. Run `npm install`.
+4. Create a `.env.local` file in the project root.
+5. Add `VITE_WEATHER_API_KEY=your_api_key`.
+6. Run `npm run dev`.
+7. Open `http://localhost:5173`.
+
+## Screenshots
+
+### Toronto Weather
+
+Default dashboard displaying current weather information for Toronto.
+
+![Toronto Weather](screenshots/toronto.png)
+
+### London Weather
+
+Weather information retrieved through the city search feature.
+
+![London Weather](screenshots/london.png)
+
+### New York Weather
+
+Weather dashboard displaying current conditions in New York.
+
+![New York Weather](screenshots/new-york.png)
+
+### Error Handling
+
+Error message displayed when an invalid city is entered.
+
+![Error Handling](screenshots/error.png)
+
+### Postman API Testing
+
+Successful API request returning a 200 OK response.
+
+![Postman](screenshots/postman.png)
+
+### Vercel Deployment
+
+Successful production deployment of the React application.
+
+![Deployment](screenshots/deployment.png)
+
+## Live Application
+
+Vercel URL: https://101394035-comp3123-labtest2.vercel.app
+
+## GitHub Repository
+
+https://github.com/nicolediamantino/101394035_comp3123_labtest2
+
+## Notes
+
+- Weather information is retrieved from OpenWeatherMap.
+- An API key is required to run the application locally.
+- Temperatures are displayed in Celsius and wind speed in kilometres per hour.
+- The local environment file is excluded from version control. Frontend environment variables remain visible in the compiled application.
